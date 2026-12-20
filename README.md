@@ -1,4 +1,4 @@
-## Hi I am Gowri Alekya 👋
+<h1 align="center">Hi I am Gowri Alekya <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="35" alt="waving hand" /></h1>
 
 <!--
 **Gowri2003Alekya/Gowri2003Alekya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
